@@ -10,4 +10,4 @@ python pdfmeta.py contract.pdf resume.pdf
 ```
 
 ### Need to Merge, Split & Strip PDF Metadata Locally?
-Check out **[Offline PDF Toolkit ($6)](https://gumroad.com)** — merge PDFs, extract page ranges, and wipe hidden metadata 100% offline with GUI + CLI.
+Check out **[Offline PDF Toolkit ($6)](https://jjht7user.gumroad.com/l/gqmle)** — merge PDFs, extract page ranges, and wipe hidden metadata 100% offline with GUI + CLI.
